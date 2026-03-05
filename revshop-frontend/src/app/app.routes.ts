@@ -47,7 +47,7 @@ export const routes: Routes = [
 {
   path: 'about-us',
   loadComponent: () =>
-    import('./features/about-us/about-us.component') 
+    import('./features/about-us/about-us.component')
       .then(m => m.AboutUsComponent)
 },
   {
