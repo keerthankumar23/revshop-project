@@ -9,14 +9,14 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.bind.annotation.CrossOrigin; // <-- Make sure to import this
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import org.example.revshop.model.User;
 import org.example.revshop.service.UserService;
 
 import java.util.Map;
 
-@CrossOrigin(origins = "http://16.170.243.20:4200") // <-- ADD THIS LINE
+@CrossOrigin(origins = "*") // <-- CHANGED THIS TO THE WILDCARD
 @RestController
 @RequestMapping("/auth")
 public class AuthController {
